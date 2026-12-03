@@ -38,6 +38,13 @@ android {
     kotlinOptions {
         jvmTarget = "11"
     }
+
+    applicationVariants.all {
+        outputs.all {
+            val output = this as? com.android.build.gradle.internal.api.BaseVariantOutputImpl
+            output?.outputFileName = "LittleSpark-v1.0-${buildType.name}.apk"
+        }
+    }
 }
 
 dependencies {
