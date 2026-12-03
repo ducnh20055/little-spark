@@ -8,7 +8,7 @@
 Thay vì ép trẻ ghi nhớ máy móc qua các trang nội dung khô khan, **LittleSpark** xây dựng môi trường học tập giống như một **sân chơi số sống động**: mỗi thao tác chạm đều có phản hồi trực quan và âm thanh rõ ràng, từng chủ đề được chia nhỏ vừa sức tiếp thu, và mọi tiến trình học tập đều được lưu trữ, đồng bộ liền mạch để bé tự tin tiến bộ mỗi ngày.
 
 ---
-##  Giá Trị Của LittlSpark
+##  Giá Trị Của LittleSpark
 
 * **Học thông qua tương tác trực tiếp:** Trẻ được chạm, chọn, ghép nối, lật thẻ, nghe đọc và làm bài tập ngắn với nhịp độ vừa phải, giúp tăng khả năng tập trung và ghi nhớ tự nhiên.
 * **Tách bạch rõ ràng từng phân hệ học tập:** Kiến trúc tách rời giữa **Pre-Maths** và **English** đảm bảo nội dung chuyên biệt, mạch lạc, không gây rối loạn khái niệm cho trẻ nhỏ.
@@ -60,7 +60,7 @@ Trình bày thẻ từ với từ vựng nổi bật, phiên âm chuẩn, nghĩa
 
 ### 2. Biên dịch & Chạy Test
 ```bash
-# Biểu diễn kiểm thử tự động (Unit Tests)
+# Kiểm thử tự động (Unit Tests)
 ./gradlew testDebugUnitTest
 
 # Biên dịch tạo bản APK Debug chính thức (LittleSpark-v1.0-debug.apk)
@@ -72,4 +72,4 @@ File APK đầu ra nằm tại: `app/build/outputs/apk/debug/LittleSpark-v1.0-de
 ---
 
 ## 📄 Giấy Phép (License)
-Dự án phát triển cho mục đích giáo dục cho trẻ em. Bản quyền thuộc về **LittleSpark**.
+Dự án phát triển phục vụ mục đích giáo dục cho trẻ em. Bản quyền thuộc về **LittleSpark**.
