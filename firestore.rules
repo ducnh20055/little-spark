@@ -1,0 +1,61 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+
+    // User profiles & study statistics
+    match /users/{userId} {
+      allow read: if isAuthenticated();
+      allow create, update: if isOwner(userId);
+      allow delete: if false;
+    }
+
+    // Pre-Maths Public Content
+    match /math_categories/{categoryId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /math_lessons/{lessonId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /math_questions/{questionId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /math_progress/{progressId} {
+      allow read, write: if isAuthenticated() && request.auth.uid == resource.data.userId;
+      allow create: if isAuthenticated() && request.auth.uid == request.resource.data.userId;
+    }
+
+    // English Public Content
+    match /english_topics/{topicId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /english_word_cards/{cardId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /english_quiz_questions/{questionId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /english_match_items/{matchId} {
+      allow read: if true;
+      allow write: if false;
+    }
+    match /english_progress/{progressId} {
+      allow read, write: if isAuthenticated() && request.auth.uid == resource.data.userId;
+      allow create: if isAuthenticated() && request.auth.uid == request.resource.data.userId;
+    }
+  }
+}
