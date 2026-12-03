@@ -1,84 +1,57 @@
-# LittleSpark 🌟 — App Học Tập Thông Minh Cho Trẻ Em (Toán & Tiếng Anh)
-
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.1.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material3-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
 ![Firebase](https://img.shields.io/badge/Firebase-Auth_%26_Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
 
-**LittleSpark** là ứng dụng giáo dục mầm non & tiểu học chất lượng cao viết bằng **Kotlin + Jetpack Compose**, kết hợp đồ họa 3D Tactile vui nhộn, âm thanh sống động, hệ thống điểm thưởng Sao/EXP/Streak liên tục và đồng bộ dữ liệu đám mây **Firebase**.
+**LittleSpark** là ứng dụng học tập giải trí trên Android kết hợp giữa **giáo dục trực quan**, **tương tác âm thanh** và **nền tảng kỹ thuật hiện đại**, giúp trẻ nhỏ tiếp cận Toán học và Tiếng Anh một cách dễ dàng, có hệ thống và bền vững theo thời gian.
+
+Thay vì ép trẻ ghi nhớ máy móc qua các trang nội dung khô khan, **LittleSpark** xây dựng môi trường học tập giống như một **sân chơi số sống động**: mỗi thao tác chạm đều có phản hồi trực quan và âm thanh rõ ràng, từng chủ đề được chia nhỏ vừa sức tiếp thu, và mọi tiến trình học tập đều được lưu trữ, đồng bộ liền mạch để bé tự tin tiến bộ mỗi ngày.
+
+---
+##  Giá Trị Của LittlSpark
+
+* **Học thông qua tương tác trực tiếp:** Trẻ được chạm, chọn, ghép nối, lật thẻ, nghe đọc và làm bài tập ngắn với nhịp độ vừa phải, giúp tăng khả năng tập trung và ghi nhớ tự nhiên.
+* **Tách bạch rõ ràng từng phân hệ học tập:** Kiến trúc tách rời giữa **Pre-Maths** và **English** đảm bảo nội dung chuyên biệt, mạch lạc, không gây rối loạn khái niệm cho trẻ nhỏ.
+* **Rèn luyện nghe & phát âm ngay từ sớm:** Tích hợp **Text-to-Speech (TTS)** hỗ trợ đọc tiếng Anh rõ ràng, kết hợp phiên âm, nghĩa tiếng Việt và câu ví dụ giúp trẻ làm quen ngữ âm chuẩn xác.
+* **Duy trì động lực học đều đặn:** Hệ thống **Sao (`⭐`)**, **Chuỗi ngày học (`🔥 Streak`)**, **Thời gian học trong tuần**, **Huy hiệu mở khóa/chưa mở khóa** và các hoạt động nhanh (*Đố vui nhanh*, *Nghe & Kể chuyện*, *Nhiệm vụ 5 phút*) tạo cảm giác chinh phục tích cực cho bé.
+* **An toàn, ổn định và dễ quản lý:** Quản lý phiên đăng nhập rõ ràng, hỗ trợ **20 avatar mặc định** dễ dàng thay đổi, tùy chọn tốc độ đọc/âm thanh/gợi ý, đặt lại tiến độ có xác nhận an toàn và hoạt động ổn định cả khi kết nối mạng chập chờn.
 
 ---
 
-## 🚀 Tính Năng Nổi Bật
+##  Tổng Quan Giao Diện Của LittleSpark
 
-### 1. 🧮 Module Toán Học (Pre-Maths)
-- **Đầy đủ các chủ đề:** Đếm số, Phép cộng, Phép trừ, Phép nhân, Phép chia và Bảng cửu chương.
-- **Thử thách 5 phút & Quick Quiz:** Thẻ học tương tác 3D sinh động, tự động cộng sao thưởng (+15 ⭐) và điểm kinh nghiệm (+30 EXP) ngay khi hoàn thành.
+### 1. Màn Hình Chào Mừng & Khởi Tạo Hành Trình Học Tập
+Mở đầu nhẹ nhàng với thông điệp thân thiện, giới thiệu nhanh các trụ cột học tập (**Đếm số**, **Phép tính**, **Chữ cái**) và cung cấp luồng **Đăng nhập / Tạo tài khoản mới** rõ ràng, chặt chẽ ngay từ bước đầu.
 
-### 2. 🔤 Module Tiếng Anh (English Hub — 4 Chế Độ 3D Độc Lập)
-- **Danh sách chủ đề (Topics):** Alphabet, Phonics, Animals, Colors, Fruits, Greetings...
-- **Chi tiết bài học 3D (`EnglishLessonDetailScreen`):** Lật thẻ từ vựng minh họa, nghe phát âm Tiếng Anh và thử thách câu hỏi ngắn.
-- **Lật thẻ từ vựng (Flashcards):** 50 thẻ từ vựng với minh họa emoji rực rỡ và phát âm chuẩn.
-- **Đoán hình vui nhộn (Picture Quiz):** 50 câu hỏi trắc nghiệm hình ảnh trực quan.
-- **Ghép chữ & Tìm từ (Word Match):** 50 cặp từ vựng Tiếng Anh – Tiếng Việt ghép đôi tương tác theo từng lượt 5 cặp.
+<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/8522c445-c10b-4089-bacc-f52e5e9e5dd5" />
 
-### 3. 🗣️ Phát Âm Tiếng Anh Chuẩn Native (TextToSpeech)
-- Tích hợp **Native TextToSpeech (`Locale.US`)** với tốc độ đọc `0.85f` chuẩn trẻ em.
-- Hiệu ứng âm thanh phản hồi (Success / Fail) được tinh chỉnh riêng cho chế độ Game & Quiz.
 
-### 4. 👤 Quản Lý Tài Khoản & Bộ 20 Avatar Mặc Định
-- **Profile Card hiện đại:** Hiển thị tên bé, email phụ huynh, số sao và chuỗi ngày streak.
-- **Biểu tượng cây bút góc Avatar:** Bấm vào khung avatar hoặc nút cây bút để chọn 1 trong **20 mẫu Avatar 3D mặc định** phong cách động vật/thiên nhiên/đồ chơi.
-- **3 Hộp thoại tương tác:**
-  1. *Tổng quan tiến độ & Thành tích:* Xem sao, EXP, streak, thời gian học và nút **🔄 Làm mới / Đồng bộ** đám mây.
-  2. *Tùy chọn học tập:* Tùy chỉnh tốc độ đọc, hiển thị gợi ý Tiếng Việt và bật/tắt âm thanh.
-  3. *Đặt lại tiến độ:* Xác nhận xóa sạch tiến độ về 0 đồng bộ lên server.
+### 2. Màn Hình Home — Trung Tâm Điều Phối Học Tập & Theo Dõi Tiến Độ
+Tổng hợp các chỉ số cốt lõi (**Sao**, **Streak**, **Thời gian đã học trong tuần**), khu vực **Góc vui học nhanh** (*Đố vui nhanh*, *Nghe & Kể chuyện*, *Hình & Màu sắc*, *Kho sao thưởng*) và **Nhiệm vụ 5 phút** điều hướng thẳng vào bài luyện tập thực tế.
 
-### 5. 🏆 Kho Huy Hiệu (20 Badges Collection)
-- Bộ **20 huy hiệu độc đáo** tự động kiểm tra điều kiện và mở khóa real-time theo tiến độ học tập (First Step, 7-Day Streak, Math Star, Bookworm, Alphabet Pro, Champion, Spark King...).
+<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/150dfd20-ee9b-47e9-bae9-00df6b0182ca" />
 
-### 6. ☁️ Đồng Bộ Phiên Đăng Nhập & Firebase Firestore
-- Tích hợp **Firebase Auth** (Email/Password & Google Sign-In) + **Cloud Firestore** (`users/{uid}`).
-- **Bảo toàn dữ liệu 100%:** Thuật toán gộp thông minh (`maxOf`) bảo vệ tiến độ học tập của bé không bị về 0 khi đăng nhập lại.
 
----
+### 3. Phân Hệ Pre-Maths — Khám Phá Con Số & Phép Tính Theo Chủ Đề
+Tổ chức các chủ đề toán học (*Tables*, *Numbers*, *Addition*, *Subtraction*...) bằng các thẻ màu nổi bật, giúp trẻ dễ phân biệt từng nhóm kiến thức và chủ động chọn bài luyện tập phù hợp.
 
-## 🛠️ Cấu Trúc Dự Án (Architecture)
+<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/e96d75ef-beea-47ff-93a7-50ea7ad60ee7" />
 
-```text
-com.example.littlespark/
-├── data/
-│   └── LittleSparkRepository.kt          # Repository trung tâm quản lý StateFlow & UI Route
-├── model/
-│   ├── AppModels.kt                       # AppUiState, AppRoute, AwardBadgeItem
-│   ├── UserProfile.kt                     # Data model thông tin người dùng
-│   ├── EnglishSampleData.kt              # Kho 50 từ vựng, 50 quiz, 50 matching pairs
-│   └── PreMathModels.kt                   # Câu hỏi và chủ đề Pre-Maths
-├── repository/
-│   ├── AuthSessionRepository.kt           # Firebase Auth + SharedPreferences local session
-│   └── UserStatsRepository.kt             # Quản lý Real-time Streak (yyyyMMdd) & Firestore sync
-├── ui/
-│   ├── components/                        # KiddoBottomNavBar, StudyTimeTracker, SoundController
-│   ├── navigation/                        # KiddoPathRootApp (Điều hướng ứng dụng)
-│   ├── screens/                           # Màn hình Onboarding, Login, SignUp, Home, PreMaths,
-│   │                                        EnglishTabContent, EnglishLessonDetail, Awards, Account
-│   └── theme/                             # Color, Type, Theme
-└── viewmodel/
-    └── MainViewModel.kt                   # ViewModel chính xử lý dữ liệu và hành động
-```
+
+### 4. Màn Hình Luyện Tập Phép Tính — Trực Quan, Rõ Ràng, Dễ Thao Tác
+Hiển thị tiến độ từng câu, điểm thưởng hiện tại, câu hỏi trung tâm và 4 lựa chọn đáp án **A / B / C / D** được thiết kế lớn, rõ nét để trẻ thao tác thoải mái và nhận phản hồi ngay lập tức.
+
+<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/37e75d83-dd73-4d28-b974-ad9f5e7e2a9a" />
+
+
+### 5. Màn Hình Học Từ Vựng Tiếng Anh — Kết Hợp Nhìn, Đọc Và Nghe Phát Âm
+Trình bày thẻ từ với từ vựng nổi bật, phiên âm chuẩn, nghĩa tiếng Việt, câu ví dụ thực tế và nút phát âm để bé vừa học mặt chữ vừa nghe cách đọc chuẩn ngay trên màn hình.
+
+<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/7b6b7893-7ed4-48c9-8af5-7b7bc227802e" />
 
 ---
 
-## 🧪 Kiểm Thử Tự Động (Automated Testing)
-
-Dự án đi kèm trọn bộ Unit Test và Compose UI Test:
-- **`DataIntegrityTest.kt`**: Kiểm tra quy mô 50 từ vựng, 50 cặp matching, 50 quiz câu hỏi, 20 avatar và đáp án chính xác.
-- **`AuthSessionTest.kt`**: Kiểm tra trạng thái khởi tạo `AppUiState` và `UserProfile`.
-- **`LittleSparkComposeUiTest.kt`**: Kiểm thử giao diện Jetpack Compose trên thiết bị/emulator.
-
----
-
-## ⚙️ Hướng Dẫn Build & Chạy Dự Án
+##  Hướng Dẫn Build & Chạy
 
 ### 1. Yêu cầu môi trường
 - Android Studio Ladybug hoặc mới hơn.
@@ -99,4 +72,4 @@ File APK đầu ra nằm tại: `app/build/outputs/apk/debug/LittleSpark-v1.0-de
 ---
 
 ## 📄 Giấy Phép (License)
-Dự án phát triển cho mục đích giáo dục cho trẻ em. Bản quyền thuộc về **LittleSpark Team**.
+Dự án phát triển cho mục đích giáo dục cho trẻ em. Bản quyền thuộc về **LittleSpark**.
