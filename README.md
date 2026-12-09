@@ -48,8 +48,3 @@ Thay vì ép trẻ ghi nhớ máy móc qua các trang nội dung khô khan, **Li
 ```
 
 File APK đầu ra nằm tại: `app/build/outputs/apk/debug/LittleSpark-v1.0-debug.apk`
-
----
-
-## 📄 Giấy Phép (License)
-Dự án phát triển phục vụ mục đích giáo dục cho trẻ em. Bản quyền thuộc về **LittleSpark**.
