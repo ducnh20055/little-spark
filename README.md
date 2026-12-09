@@ -19,36 +19,13 @@ Thay vì ép trẻ ghi nhớ máy móc qua các trang nội dung khô khan, **Li
 ---
 
 ##  Tổng Quan Giao Diện Của LittleSpark
-
-### 1. Màn Hình Chào Mừng & Khởi Tạo Hành Trình Học Tập
-Mở đầu nhẹ nhàng với thông điệp thân thiện, giới thiệu nhanh các trụ cột học tập (**Đếm số**, **Phép tính**, **Chữ cái**) và cung cấp luồng **Đăng nhập / Tạo tài khoản mới** rõ ràng, chặt chẽ ngay từ bước đầu.
-
-<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/8522c445-c10b-4089-bacc-f52e5e9e5dd5" />
-
-
-### 2. Màn Hình Home — Trung Tâm Điều Phối Học Tập & Theo Dõi Tiến Độ
-Tổng hợp các chỉ số cốt lõi (**Sao**, **Streak**, **Thời gian đã học trong tuần**), khu vực **Góc vui học nhanh** (*Đố vui nhanh*, *Nghe & Kể chuyện*, *Hình & Màu sắc*, *Kho sao thưởng*) và **Nhiệm vụ 5 phút** điều hướng thẳng vào bài luyện tập thực tế.
-
-<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/150dfd20-ee9b-47e9-bae9-00df6b0182ca" />
-
-
-### 3. Phân Hệ Pre-Maths — Khám Phá Con Số & Phép Tính Theo Chủ Đề
-Tổ chức các chủ đề toán học (*Tables*, *Numbers*, *Addition*, *Subtraction*...) bằng các thẻ màu nổi bật, giúp trẻ dễ phân biệt từng nhóm kiến thức và chủ động chọn bài luyện tập phù hợp.
-
-<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/e96d75ef-beea-47ff-93a7-50ea7ad60ee7" />
-
-
-### 4. Màn Hình Luyện Tập Phép Tính — Trực Quan, Rõ Ràng, Dễ Thao Tác
-Hiển thị tiến độ từng câu, điểm thưởng hiện tại, câu hỏi trung tâm và 4 lựa chọn đáp án **A / B / C / D** được thiết kế lớn, rõ nét để trẻ thao tác thoải mái và nhận phản hồi ngay lập tức.
-
-<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/37e75d83-dd73-4d28-b974-ad9f5e7e2a9a" />
-
-
-### 5. Màn Hình Học Từ Vựng Tiếng Anh — Kết Hợp Nhìn, Đọc Và Nghe Phát Âm
-Trình bày thẻ từ với từ vựng nổi bật, phiên âm chuẩn, nghĩa tiếng Việt, câu ví dụ thực tế và nút phát âm để bé vừa học mặt chữ vừa nghe cách đọc chuẩn ngay trên màn hình.
-
-<img width="240" height="534" alt="image" src="https://github.com/user-attachments/assets/7b6b7893-7ed4-48c9-8af5-7b7bc227802e" />
-
+<p align="center">
+  <img width="18%" alt="Màn Hình Chào Mừng & Khởi Tạo Hành Trình Học Tập" src="https://github.com/user-attachments/assets/8522c445-c10b-4089-bacc-f52e5e9e5dd5" />
+  <img width="18%" alt="Màn Hình Home — Trung Tâm Điều Phối Học Tập & Theo Dõi Tiến Độ" src="https://github.com/user-attachments/assets/150dfd20-ee9b-47e9-bae9-00df6b0182ca" />
+  <img width="18%" alt="Phân Hệ Pre-Maths — Khám Phá Con Số & Phép Tính Theo Chủ Đề" src="https://github.com/user-attachments/assets/e96d75ef-beea-47ff-93a7-50ea7ad60ee7" />
+  <img width="18%" alt="Màn Hình Luyện Tập Phép Tính — Trực Quan, Rõ Ràng, Dễ Thao Tác" src="https://github.com/user-attachments/assets/37e75d83-dd73-4d28-b974-ad9f5e7e2a9a" />
+  <img width="18%" alt="Màn Hình Học Từ Vựng Tiếng Anh — Kết Hợp Nhìn, Đọc Và Nghe Phát Âm" src="https://github.com/user-attachments/assets/7b6b7893-7ed4-48c9-8af5-7b7bc227802e" />
+</p>
 ---
 
 ##  Hướng Dẫn Build & Chạy
