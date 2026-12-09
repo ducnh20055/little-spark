@@ -1,3 +1,4 @@
+# LittleSpark — Ứng dụng học tập trên Android
 ![Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
 ![Kotlin](https://img.shields.io/badge/Kotlin-2.1.10-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 ![Jetpack Compose](https://img.shields.io/badge/Jetpack_Compose-Material3-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white)
@@ -26,7 +27,9 @@ Thay vì ép trẻ ghi nhớ máy móc qua các trang nội dung khô khan, **Li
   <img width="18%" alt="Màn Hình Luyện Tập Phép Tính — Trực Quan, Rõ Ràng, Dễ Thao Tác" src="https://github.com/user-attachments/assets/37e75d83-dd73-4d28-b974-ad9f5e7e2a9a" />
   <img width="18%" alt="Màn Hình Học Từ Vựng Tiếng Anh — Kết Hợp Nhìn, Đọc Và Nghe Phát Âm" src="https://github.com/user-attachments/assets/7b6b7893-7ed4-48c9-8af5-7b7bc227802e" />
 </p>
+
 ---
+
 
 ##  Hướng Dẫn Build & Chạy
 
